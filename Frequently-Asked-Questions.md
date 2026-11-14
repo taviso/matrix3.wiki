@@ -6,10 +6,12 @@ When a website registers a Service Worker, the Content Security Policy specified
 
 To help solve this, matrix³ added an indicator icon (🔧) to the Report panel when a Service Worker is detected. In some cases, we can also stop it so that it registers again with the new policy.
 
-Another possibility is another extension (like an adblocker) is using `Proxy` objects in content scripts to intercept requests so it can analyze them. Chrome thinks the request is coming from an extension and not the site, and so doesn't generate the report we need. If you don't want to disable the adblocker, you can open the console and see the violation yourself, e.g.:
+Another possibility is another extension (like an adblocker) is using `Proxy` objects in content scripts to intercept requests so it can analyze them. Chrome thinks the request is coming from an extension and not the site, and so doesn't generate the report we need.
+
+If you don't want to disable the adblocker or matrix³ temporarily, you can open the console and see the violation yourself, e.g.:
 
 ```
 Connecting to 'https://www.foo.com' violates the following Content Security Policy directive: "connect-src 'self' http://*.bar.com". The action has been blocked.
 ```
 
-In this case, you can see `connect-src` requires `*.foo.com`. 
+In this case, you can see `connect-src` requires `*.foo.com`.
