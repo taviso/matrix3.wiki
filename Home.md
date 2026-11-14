@@ -1,6 +1,6 @@
 Welcome to the matrix³ wiki.
 
-The matrix³ extension is a minimalist content policy manager for power users, it allows you to control what web features sites have access to.
+The matrix³ Chrome extension is a minimalist content policy manager for power users, it allows you to control what web features sites have access to.
 
 You can control what third parties are allowed to provide sub-resources, or disable features like fonts, frames or scripts.
 
