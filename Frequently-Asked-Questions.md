@@ -14,4 +14,4 @@ If you don't want to disable the adblocker or matrix³ temporarily, you can open
 Connecting to 'https://www.foo.com' violates the following Content Security Policy directive: "connect-src 'self' http://*.bar.com". The action has been blocked.
 ```
 
-In this case, you can see `connect-src` requires `*.foo.com`.
+In this case, you can see `connect-src` requires `*.foo.com`. You can create custom rules from the `Groups` panel, if the source is not already visible.
