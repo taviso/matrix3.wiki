@@ -15,3 +15,5 @@ Connecting to 'https://www.foo.com' violates the following Content Security Poli
 ```
 
 In this case, you can see `connect-src` requires `*.foo.com`. You can create custom rules from the `Groups` panel, if the source is not already visible.
+
+A third possibility is you're browsing in `sandbox` mode. In this case, you must disable `sandbox` to get reports - Chrome simply doesn't report violations when the sandbox is enabled, we can't access them. Don't worry, matrix³ defaults to a safe default policy when you disable the sandbox, so you can slowly enable more features until the site works.
