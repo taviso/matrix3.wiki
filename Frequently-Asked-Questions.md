@@ -32,3 +32,12 @@ A third possibility is you're browsing with the `sandbox` directive enabled. In 
 
 <img width="300" height="338" alt="image" src="https://github.com/user-attachments/assets/497ba705-52eb-47c1-a2e7-6824e445d86a" />
 
+### Q. What does `unsafe` mean, should I enable it?
+
+The term `unsafe` comes from the <abbr title="Content Security Policy">CSP</abbr> specification, don't worry, it's not dangerous! It's *unsafe* because it might defeat what you were trying to achieve with your policy!
+
+For example, `unsafe-eval` means that the site can use `eval()`, which turns strings into javascript.
+
+Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> `'self'` only.
+
+That will work, but if you *also* enabled `unsafe-eval` and <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to another website, fetch the code, then `eval()` it!
