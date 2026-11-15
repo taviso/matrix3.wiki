@@ -4,7 +4,7 @@ Visit the [[Getting Started]] guide, or view [[Frequently Asked Questions|Freque
 
 ## About
 
-The matrix<sup>3</sup> Chrome extension is a minimalist content policy manager for power users that allows you to control what web features sites have access to.
+The matrix<sup>3</sup> Chrome extension is a minimalist content policy manager for power users that allows you to control what websites have access to.
 
 <img width="128" height="128" alt="matrix3_128" src="https://github.com/user-attachments/assets/bc65be5f-6bd9-47e9-8057-e9251cea45c4" />
 
