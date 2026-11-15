@@ -8,7 +8,7 @@ The matrix<sup>3</sup> Chrome extension is a minimalist content policy manager f
 
 <img width="128" height="128" alt="matrix3_128" src="https://github.com/user-attachments/assets/bc65be5f-6bd9-47e9-8057-e9251cea45c4" />
 
-You can control what third parties are allowed to provide sub-resources, or disable features like fonts, frames or scripts.
+For example, you can control what third parties are allowed to provide sub-resources, or disable features like fonts, frames or scripts.
 
 If you browse in a ***Permissive*** mode, you might never notice matrix<sup>3</sup> until you want to disable something.
 
