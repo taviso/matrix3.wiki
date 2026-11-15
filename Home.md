@@ -12,6 +12,6 @@ For example, you can control what third parties are allowed to provide sub-resou
 
 If you browse in a ***Permissive*** mode, you might never notice matrix<sup>3</sup> until you want to disable something.
 
-If you browse in a ***Strict*** mode, some websites might not work correctly... some might work better!
+If you browse in a ***Strict*** mode, some websites might not work correctly... but some might work better!
 
-You can adjust the permissions in matrix<sup>3</sup> until the site works the way you like.
+You can adjust the permissions in matrix<sup>3</sup> until sites work the way you like.
