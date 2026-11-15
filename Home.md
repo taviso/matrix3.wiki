@@ -1,9 +1,15 @@
-Welcome to the matrix³ wiki.
+Welcome to the matrix<sup>3</sup> wiki.
 
-The matrix³ Chrome extension is a minimalist content policy manager for power users that allows you to control what web features sites have access to.
+Visit the [[Getting Started]] guide, or view [[Frequently Asked Questions|Frequently-Asked-Questions]].
+
+## About
+
+This matrix<sup>3</sup> Chrome extension is a minimalist content policy manager for power users that allows you to control what web features sites have access to.
+
+<img width="128" height="128" alt="matrix3_128" src="https://github.com/user-attachments/assets/bc65be5f-6bd9-47e9-8057-e9251cea45c4" />
 
 You can control what third parties are allowed to provide sub-resources, or disable features like fonts, frames or scripts.
 
-If you browse in a Permissive mode, you might never notice matrix³ until you want to disable something. If you browse in a Stricter mode, some websites might not work (some might work better!), but matrix³ allows you to figure out the minimal access they need to function.
+If you browse in a ***Permissive*** mode, you might never notice matrix<sup>3</sup> until you want to disable something.
 
-[[Frequently Asked Questions|Frequently-Asked-Questions]]
+If you browse in a ***Strict*** mode, some websites might not work (some might work better!). However, matrix<sup>3</sup> allows you to figure out the minimum permissions they need.
