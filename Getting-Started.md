@@ -1,3 +1,5 @@
+> Note: This document was written by a human, not by AI.
+
 # Installation
 
 You can install matrix<sup>3</sup> from the Chrome Web Store, just click the button below.
