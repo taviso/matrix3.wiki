@@ -38,7 +38,7 @@ You can control fonts, frames, media (audio and video), and many others.
 
 > Note: matrix<sup>3</sup> uses Content Security Policy (CSP) to control websites, if you're interested in technical details, this [guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP) is a good introduction.
 
-The **Source** column describes where websites are allowed to load that sub resources from. For example, if you check `'none`' under <abbr title="script-src">📜</abbr>, then *no* scripts are ever allowed.
+The **Source** column describes where websites are allowed to load those sub resources from. For example, if you check `'none'` under <abbr title="script-src">📜</abbr>, then *no* scripts are ever allowed.
 
 * `'none'` means this permission is never granted, without any exceptions.
 * `'self'` means the current site can provide this resource, but no third parties.
