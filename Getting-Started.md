@@ -18,3 +18,45 @@ If you want matrix<sup>3</sup> to disable things like scripts, fonts or frames b
 
 The sidebar opens to the **Report** panel by default, this lets you configure permissions for the active website.
 
+### Report Panel
+
+#### Understanding Sources, Directives and Violations.
+
+The *Source Directives* table describes all the permissions the website has at a glance.
+
+<img width="366" height="116" alt="{3CDD32EF-627C-4AFC-A724-53A4A3DD61FD}" src="https://github.com/user-attachments/assets/97c85d34-39e3-49fb-99ab-495157b0e97b" />
+
+The tabs at the top let you choose which <abbr title="The domain or hostname of the website">*Origin*</abbr> you are choosing permissions for. Most websites will only have one tab, but if the website embeds content from other sites, there might be multiple.
+
+Each icon in the **Source** row represents a different permission that you can Grant or Deny the website, you can hover the mouse over each checkbox to see a description.
+
+* The 📜 icon is `script-src`, it controls where javascript is allowed to come from.
+* The 🦚 icon is `style-src`, it controls where stylesheets are allowed.
+* The 🖼️ icon is `img-src`, it controls where images can be loaded from.
+
+You can control fonts, frames, media (audio and video), and many others.
+
+> Note: matrix<sup>3</sup> uses Content Security Policy (CSP) to control websites, if you're interested in technical details, this [guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP) is a good introduction.
+
+The **Source** column describes where websites are allowed to load that sub resources from. For example, if you check `'none`' under <abbr title="script-src">📜</abbr>, then *no* scripts are ever allowed.
+
+* `'none'` means this permission is never granted, without any exceptions.
+* `'self'` means the current site can provide this resource, but no third parties.
+* `https:` means third parties can provide this resource, so long as it's loaded securely.
+
+There are also some technical sources that you might run into like `unsafe-eval` and `unsafe-inline`.
+
+##### Unsafe
+
+The term `unsafe` comes from the <abbr title="Content Security Policy">CSP</abbr> specification, don't worry, it's not dangerous! It's *unsafe* because it might defeat what you were trying to achieve with your policy!
+
+For example, `unsafe-eval` means that the site can use `eval()`, which turns strings into javascript.
+
+Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> `'self'` only.
+
+That will work, but if you *also* enabled `unsafe-eval` and <abbr title="connect-src">🔌</abbr> `https:`, the site can connect to another website, fetch the code, then `eval()` it!
+
+- Session and Dynamic
+
+- Sandboxing
+- Server Suggested Policies
