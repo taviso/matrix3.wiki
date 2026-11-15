@@ -45,7 +45,7 @@ The **Source** column describes where websites are allowed to load those sub res
 * `'none'` means this permission is never granted, without any exceptions.
 * `'self'` means the current site can provide this resource, but no third parties.
 * `https:` means *any* third party can provide this resource, so long as it's loaded securely.
-  * You can also be more specific, `https://*.example.com` means that `example.com` is allowed to provide this resource.
+  * You can also be more specific, `https://*.example.com` means that any `example.com` subdomain can provide this resource.
 
 There are also some technical sources that you might run into like `unsafe-eval` and `unsafe-inline`.
 
@@ -53,11 +53,11 @@ There are also some technical sources that you might run into like `unsafe-eval`
 
 The term `unsafe` comes from the <abbr title="Content Security Policy">CSP</abbr> specification, don't worry, it's not dangerous! It's *unsafe* because it might defeat what you were trying to achieve with your policy!
 
-For example, `unsafe-eval` means that the site can use `eval()`, which turns strings into javascript.
+For example, `'unsafe-eval'` means that the site can use `eval()`, which turns strings into javascript.
 
 Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> to `'self'` only.
 
-That will work, but if you *also* enabled `unsafe-eval` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then use `eval()` to run the code! That might not be what you intended, so the `unsafe-` prefix reminds you!
+That *will* work, but if you *also* enabled `'unsafe-eval'` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then use `eval()` to run the code! That might not be what you intended, so the `unsafe-` prefix reminds you!
 
 > Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment! The worst possible result if you make a mistake is the site runs with normal permissions as if you had never installed matrix<sup>3</sup>.
 
