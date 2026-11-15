@@ -2,7 +2,7 @@
 
 #### Web Workers
 
-The number one explanation for this is `Service Workers` or `Shared Workers`. These are web features that allow a website to create persistent background scripts. 
+The number one explanation for this is `Service Workers` or `Shared Workers`. These are persistent background scripts created by websites.
 
 When a website registers a Service Worker, the Content Security Policy specified at the time the script was loaded applies for the lifetime of the worker, even if you later change the policy and reload the page. This means the observed behavior of the page and the report panel appear to be out of sync.
 
