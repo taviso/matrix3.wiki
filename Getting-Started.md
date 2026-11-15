@@ -28,7 +28,7 @@ The *Source Directives* table describes all the permissions the website has at a
 
 <img width="366" height="116" alt="{3CDD32EF-627C-4AFC-A724-53A4A3DD61FD}" src="https://github.com/user-attachments/assets/97c85d34-39e3-49fb-99ab-495157b0e97b" />
 
-The tabs at the top let you choose which <abbr title="The domain or hostname of the website">*Origin*</abbr> you are choosing permissions for. Most websites will only have one tab, but if the website embeds content from other sites, there might be multiple.
+The tabs at the top let you choose which <abbr title="The domain or hostname of the website">*Origin*</abbr> you are viewing permissions for. Most websites will only have one tab, but if the website embeds content from other sites, there might be multiple.
 
 Each icon in the **Source** row represents a different permission that you can Grant or Deny the website, you can hover the mouse over each checkbox to see a description.
 
