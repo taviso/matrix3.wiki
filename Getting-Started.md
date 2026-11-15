@@ -44,7 +44,8 @@ The **Source** column describes where websites are allowed to load those sub res
 
 * `'none'` means this permission is never granted, without any exceptions.
 * `'self'` means the current site can provide this resource, but no third parties.
-* `https:` means third parties can provide this resource, so long as it's loaded securely.
+* `https:` means *any* third party can provide this resource, so long as it's loaded securely.
+  * You can also be more specific, `https://*.example.com` means that `example.com` is allowed to provide this resource.
 
 There are also some technical sources that you might run into like `unsafe-eval` and `unsafe-inline`.
 
