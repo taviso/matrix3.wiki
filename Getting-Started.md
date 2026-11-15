@@ -56,7 +56,7 @@ For example, `unsafe-eval` means that the site can use `eval()`, which turns str
 
 Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> to `'self'` only.
 
-That will work, but if you *also* enabled `unsafe-eval` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to another website, fetch the code, then `eval()` the code itself!
+That will work, but if you *also* enabled `unsafe-eval` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then `eval()` the code itself!
 
 - Session and Dynamic
 
