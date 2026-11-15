@@ -47,7 +47,7 @@ The **Source** column describes where websites are allowed to load those sub res
 * `https:` means *any* third party can provide this resource, so long as it's loaded securely.
   * You can also be more specific, `https://*.example.com` means that any `example.com` subdomain can provide this resource.
 
-There are also some technical sources that you might run into like `unsafe-eval` and `unsafe-inline`.
+There are also some other sources that you might run into like `'unsafe-eval'` and `'unsafe-inline'`.
 
 ##### Unsafe
 
