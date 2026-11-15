@@ -54,7 +54,7 @@ The term `unsafe` comes from the <abbr title="Content Security Policy">CSP</abbr
 
 For example, `unsafe-eval` means that the site can use `eval()`, which turns strings into javascript.
 
-Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> `'self'` only.
+Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> to `'self'` only.
 
 That will work, but if you *also* enabled `unsafe-eval` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to another website, fetch the code, then `eval()` the code itself!
 
