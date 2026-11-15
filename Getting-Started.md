@@ -59,7 +59,7 @@ Let's say you don't want a site to load any scripts from third parties, you coul
 
 That *will* work, but if you *also* enabled `'unsafe-eval'` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then use `eval()` to run the code! That might not be what you intended, so the `unsafe-` prefix reminds you!
 
-> Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment! The worst possible result if you make a mistake is the site runs with normal permissions as if you had never installed matrix<sup>3</sup>.
+> Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment!
 
 - Session and Dynamic
 
