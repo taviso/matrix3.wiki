@@ -2,13 +2,15 @@
 
 #### Web Workers
 
-The number one explanation for this is `Service Workers` or `Shared Workers`. These are web features that allow a website to create persistent background scripts.
+The number one explanation for this is `Service Workers` or `Shared Workers`. These are web features that allow a website to create persistent background scripts. 
 
 When a website registers a Service Worker, the Content Security Policy specified at the time the script was loaded applies for the lifetime of the worker, even if you later change the policy and reload the page. This means the observed behavior of the page and the report panel appear to be out of sync.
 
 To help solve this, matrix³ added an indicator icon (🔧) to the Report panel when a Service Worker is detected. In some cases, we can also stop it so that it registers again with the new policy.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/92eb8c14-5498-4d3f-80e8-e4f80567f910" />
+
+> Note: You can control which websites are allowed to create Web Workers with the `worker-src` directive, set it to `'none'` to disable them.
 
 #### Extensions
 
@@ -22,7 +24,7 @@ Connecting to 'https://www.foo.com' violates the following Content Security Poli
 
 In this case, you can see `connect-src` requires `*.foo.com`. You can create custom rules from the `Groups` panel, if the source is not already visible.
 
-> Note that if you're using uBlock Origin Lite, temporarily switching to "Basic" mode is enough.
+> Note: If you're using uBlock Origin Lite, temporarily switching to "Basic" mode is enough.
 
 #### Sandbox
 
