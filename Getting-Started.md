@@ -57,7 +57,7 @@ For example, `'unsafe-eval'` means that the site can use `eval()`, which turns s
 
 Let's say you don't want a site to load any scripts from third parties, you could set <abbr title="script-src">📜</abbr> to `'self'` only.
 
-That *will* work, but if you *also* enabled `'unsafe-eval'` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then use `eval()` to run the code! That might not be what you intended, so the `unsafe-` prefix reminds you!
+That *will* work, but if you *also* enabled `'unsafe-eval'` and set <abbr title="connect-src">🔌</abbr> to `https:`, the site can connect to any other website, fetch the code, then use `eval()` to run the code! That might not be what you intended, so the `unsafe-` prefix reminds you.
 
 > Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment!
 
