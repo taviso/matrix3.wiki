@@ -77,9 +77,9 @@ If the site doesn't work, you can choose to allow these requests then reload the
 
 Every change you make to site permissions creates a temporary *Session* rule. That means it isn't permanent and only lasts while the browser is running.
 
-If you just a site to work this time, but don't want to make a permanent change - don't worry about it, the next time you start Chrome it will be back to normal!
+The next time you start Chrome it will revert back to normal!
 
-If you ***do*** want a change to be permanent, you can click the `Commit` button - this converts it into a *Dynamic* rule that is saved when you close Chrome.
+If you ***do*** want a change to be permanent, you can click the `Commit` button - this converts it into a *Dynamic* rule that Chrome remembers.
 
 <img width="372" height="195" alt="{0D50043F-D9B6-459B-9B66-B76B0FCBAF8A}" src="https://github.com/user-attachments/assets/38d6b293-e8d9-41c9-a9ec-3bd55855910f" />
 
