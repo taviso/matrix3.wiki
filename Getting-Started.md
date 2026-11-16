@@ -85,9 +85,9 @@ If you ***do*** want a change to be permanent, you can click the `Commit` button
 
 > Note: If you make a mistake, don't worry! You can click `Uncommit` to undo that operation!
 
-- You can also click `Abandon` to throw all your temporary changes away.
+- You can also click `Abandon` to throw all your temporary changes to the current site away.
   - If there was a saved rule Chrome will revert to using that. If not, the site will start using the default rules again.
-- If you want to throw away all rules (temporary or permanent), click `Reset`.
+- If you want to throw away all rules (temporary or permanent) for this site, click `Reset`.
   - Chrome will start using the defaults again on the next reload.
 
 #### Disabling Rules
