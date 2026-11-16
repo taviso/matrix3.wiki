@@ -16,6 +16,8 @@ By default, matrix<sup>3</sup> operates in *Permissive* mode, it won't block any
 
 If you want matrix<sup>3</sup> to disable things like scripts, fonts or frames by default, switch to the **Options** panel, and choose how strict you would like the default policy.
 
+> Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment!
+
 ## Side Panel
 
 The side panel opens to the **Report** panel by default, this lets you configure permissions for the active website.
@@ -61,7 +63,42 @@ That *will* work, but if you *also* enabled `'unsafe-eval'` and set <abbr title=
 
 > Note: Because matrix<sup>3</sup> can *never* increase the privileges of a site (only reduce them), it's quite safe to experiment!
 
-- Session and Dynamic
+### Violations
 
-- Sandboxing
-- Server Suggested Policies
+If the site tries to use any privileges that you haven't granted, matrix<sup>3</sup> can detect this and highlights those permissions in orange.
+
+<img width="369" height="207" alt="image" src="https://github.com/user-attachments/assets/9054131e-2e47-4c82-8753-5ca7f4e6a12f" />
+
+In this example, the site wanted to register a <abbr title="A persistent background script">Service Worker</abbr> from `'self'` (i.e. the current website), load a script from a third party domain, and then fetch data from another domain.
+
+If the site doesn't work, you can choose to allow these requests then reload the page by clicking `Reload`.
+
+### Session and Dynamic Rules
+
+Every change you make to site permissions creates a temporary *Session* rule. That means it isn't permanent and only lasts while the browser is running.
+
+If you just a site to work this time, but don't want to make a permanent change - don't worry about it, the next time you start Chrome it will be back to normal!
+
+If you ***do*** want a change to be permanent, you can click the `Commit` button - this converts it into a *Dynamic* rule that is saved when you close Chrome.
+
+<img width="372" height="195" alt="{0D50043F-D9B6-459B-9B66-B76B0FCBAF8A}" src="https://github.com/user-attachments/assets/38d6b293-e8d9-41c9-a9ec-3bd55855910f" />
+
+> Note: If you make a mistake, don't worry! You can click `Uncommit` to undo that operation!
+
+- You can also click `Abandon` to throw all your temporary changes away.
+  - If there was a saved rule Chrome will revert to using that. If not, the site will start using the default rules again.
+- If you want to throw away all rules (temporary or permanent), click `Reset`.
+  - Chrome will start using the defaults again on the next reload.
+
+#### Disabling Rules
+
+If a site just isn't working, and you don't have time to troubleshoot, another option is to click `Disable`.
+
+This will temporarily disable matrix<sup>3</sup> on the current tab only - other tabs continue to work normally!
+
+Remember this is per-tab, so even navigating to another site won't resume your rules!
+
+Click `Resume` or close the tab to continue when you're finished.
+
+#### Sandboxing
+#### Server Suggested Policies
