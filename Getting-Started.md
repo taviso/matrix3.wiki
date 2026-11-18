@@ -101,4 +101,15 @@ Remember this is per-tab, so even navigating to another site won't resume your r
 Click `Resume` or close the tab to continue when you're finished.
 
 #### Sandboxing
+
+The Sandbox Directives section allows you to enable extra restrictions for websites. The full list of restrictions is described [here](https://www.w3schools.com/tags/att_iframe_sandbox.asp), but scripts, forms, cookies and downloads are all disabled by default.
+
+<img width="369" height="306" alt="{3835347E-AE77-4906-8013-D3230B52A69F}" src="https://github.com/user-attachments/assets/8bd9f2eb-fd55-4be5-bb44-a7cbbae1f3c4" />
+
+> Note: The list of exceptions is hidden if the sandbox is disabled, enable it to see them all!
+
+If you ***do*** enable scripts, by default they're executed in a special isolated origin that restricts what they can do. Many simple sites will work just fine, but more complex sites might need you to enable `Allow Same Origin` as well.
+
+If you decide to disable the sandbox entirely, matrix<sup>3</sup> will make sure a sensible default policy is configured, which you can then adjust however you like.
+
 #### Server Suggested Policies
