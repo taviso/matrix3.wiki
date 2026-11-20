@@ -24,7 +24,7 @@ The side panel opens to the **Report** panel by default, this lets you configure
 
 ### Report Panel
 
-#### Understanding Sources, Directives and Violations.
+#### Understanding Sources, Directives and Violations
 
 The *Source Directives* table describes all the permissions the website has at a glance.
 
@@ -102,7 +102,7 @@ Click `Resume` or close the tab to continue when you're finished.
 
 #### Sandboxing
 
-The Sandbox Directives section allows you to enable extra restrictions for websites. The full list of restrictions is described [here](https://www.w3schools.com/tags/att_iframe_sandbox.asp), but scripts, forms, cookies and downloads are all disabled by default.
+The Sandbox Directives section allows you to enable extra restrictions for websites. The full list of restrictions is described [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/sandbox), but scripts, forms, cookies and downloads are all disabled by default.
 
 <img width="369" height="306" alt="{3835347E-AE77-4906-8013-D3230B52A69F}" src="https://github.com/user-attachments/assets/8bd9f2eb-fd55-4be5-bb44-a7cbbae1f3c4" />
 
