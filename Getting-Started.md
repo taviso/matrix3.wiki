@@ -113,3 +113,17 @@ If you ***do*** enable scripts, by default they're executed in a special isolate
 If you decide to disable the sandbox entirely, matrix<sup>3</sup> will make sure a sensible default policy is configured, which you can then adjust however you like.
 
 #### Server Suggested Policies
+
+Many sites will provide their own security policy, you can click **Server Suggested Policy** to see what policy the server claims it needs.
+
+This will usually be far more than it *actually* needs! It might be useful to make adjustments and click *Accept* to use it as your base policy.
+
+<img width="504" height="217" alt="{694B7A1D-B77D-4F1E-9410-C994D55BE2BD}" src="https://github.com/user-attachments/assets/0e16132c-b7b2-4b5b-a533-6ebf3e97a53d" />
+
+> Note: You can just ignore the Server Suggested Policy if you like!
+
+You might also see a list of extra directives the server requests. These directives are not managed by matrix<sup>3</sup>, but they are automatically enforced and just reported to be informative.
+
+<img width="496" height="172" alt="{53E10B9D-5993-4FF1-823C-10243D247A70}" src="https://github.com/user-attachments/assets/24489987-c872-416a-85cb-b334e855d81b" />
+
+The way matrix<sup>3</sup> works is by adding *additional* restrictions, so we will never weaken a policy provided by the site - only make it more restrictive. This is a core concept in CSP, multiple policies are always [additive](https://www.w3.org/TR/CSP3/#multiple-policies).
