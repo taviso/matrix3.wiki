@@ -127,3 +127,23 @@ You might also see a list of extra security directives the server requests. Thes
 <img width="496" height="172" alt="{53E10B9D-5993-4FF1-823C-10243D247A70}" src="https://github.com/user-attachments/assets/24489987-c872-416a-85cb-b334e855d81b" />
 
 The way matrix<sup>3</sup> works is by adding *additional* restrictions, so we will never weaken a policy provided by the site - only make it more restrictive. This is a core concept in CSP, multiple policies are always [additive](https://www.w3.org/TR/CSP3/#multiple-policies).
+
+### Rules Panel
+
+The rules panel allows you to search and manage all your saved rules. 
+
+<img width="379" height="418" alt="{71D168B0-F7E9-4C70-B889-42583D5CB8C6}" src="https://github.com/user-attachments/assets/fbdad1d8-d0c2-467d-8802-edfce954bc92" />
+
+The sections are divided into *Session* rules (temporary rules that are discarded when you exit Chrome), and *Dynamic* rules (permanent rules).
+
+You can search your rules by entering some search terms in the `Filter...` text box, and hover the mouse over the icons to see the allowed sources for each directive.
+
+#### Actions
+
+The buttons below each section allow you to Commit (make permanent), Remove (Delete) or Uncommit (make temporary). You can also Invert your selection.
+
+#### Static Rulesets
+
+You can't modify the Static Rulesets, but you can see which rulesets are enabled by scrolling to the end of the rules panel. These rulesets are controlled by the policy you've selected in the *Options* panel.
+
+<img width="377" height="189" alt="{08FBC5FF-4E8B-4468-A6AB-AD97E699C315}" src="https://github.com/user-attachments/assets/542565e5-45c7-47bb-b587-938d0ee3add3" />
